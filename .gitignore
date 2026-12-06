@@ -1,5 +1,6 @@
 node_modules/
 .cursor/
+.vscode/
 .env
 data/
 .venv/
@@ -7,3 +8,4 @@ __pycache__/
 *.pyc
 package-lock.json
 package.json
+WDIT.zip
