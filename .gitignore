@@ -1,0 +1,9 @@
+node_modules/
+.cursor/
+.env
+data/
+.venv/
+__pycache__/
+*.pyc
+package-lock.json
+package.json

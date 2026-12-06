@@ -1,0 +1,20 @@
+{
+  "name": "what-day-is-today",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Discord bot that posts confirmed national and international days.",
+  "scripts": {
+    "start": "node --watch --watch-path=.env src/index.js",
+    "test": "node src/selftest.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "luxon": "^3.7.2"
+  }
+}
